@@ -1,0 +1,136 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #f4f4f4;
+  color: #333;
+  padding: 20px;
+}
+
+.container {
+  max-width: 800px;
+  margin: auto;
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+form,
+.controls {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+  flex-wrap: wrap;
+}
+
+input,
+select,
+button {
+  padding: 10px;
+}
+
+button {
+  cursor: pointer;
+}
+
+#taskList {
+  list-style: none;
+}
+
+.task-item {
+  background: #eee;
+  padding: 15px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.task-left {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.completed {
+  text-decoration: line-through;
+  opacity: 0.6;
+}
+
+.category {
+  font-size: 12px;
+  padding: 3px 8px;
+  border-radius: 5px;
+  width: fit-content;
+  color: white;
+}
+
+.Personal {
+  background: #3498db;
+}
+
+.Work {
+  background: #2ecc71;
+}
+
+.School {
+  background: #9b59b6;
+}
+
+.priority {
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.High {
+  color: red;
+}
+
+.Medium {
+  color: orange;
+}
+
+.Low {
+  color: green;
+}
+
+.task-buttons {
+  display: flex;
+  gap: 5px;
+}
+
+#notification {
+  margin-bottom: 10px;
+  color: green;
+  font-weight: bold;
+}
+
+#loading {
+  display: none;
+  margin-bottom: 10px;
+  color: blue;
+}
+
+.dark-mode {
+  background: #222;
+  color: white;
+}
+
+.dark-mode .container {
+  background: #333;
+}
+
+.dark-mode .task-item {
+  background: #444;
+}

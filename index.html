@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Task Manager</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>Task Manager</h1>
+
+    <!-- FORM -->
+    <form id="taskForm">
+      <input type="text" id="taskInput" placeholder="Enter a task..." required>
+
+      <select id="categorySelect">
+        <option value="Personal">Personal</option>
+        <option value="Work">Work</option>
+        <option value="School">School</option>
+      </select>
+
+      <select id="prioritySelect">
+        <option value="Low">Low Priority</option>
+        <option value="Medium">Medium Priority</option>
+        <option value="High">High Priority</option>
+      </select>
+
+      <button type="submit">Add Task</button>
+    </form>
+
+    <!-- SEARCH -->
+    <div class="controls">
+      <input type="text" id="searchInput" placeholder="Search tasks...">
+
+      <select id="filterCategory">
+        <option value="All">All Categories</option>
+        <option value="Personal">Personal</option>
+        <option value="Work">Work</option>
+        <option value="School">School</option>
+      </select>
+
+      <button id="darkModeBtn">Dark Mode</button>
+    </div>
+
+    <!-- COUNTER -->
+    <div class="task-counter">
+      <p>Total: <span id="totalTasks">0</span></p>
+      <p>Completed: <span id="completedTasks">0</span></p>
+      <p>Pending: <span id="pendingTasks">0</span></p>
+    </div>
+
+    <!-- NOTIFICATION -->
+    <div id="notification"></div>
+
+    <!-- LOADING -->
+    <div id="loading">Loading...</div>
+
+    <!-- TASK LIST -->
+    <ul id="taskList"></ul>
+
+    <!-- EXPORT -->
+    <button id="exportBtn">Export Tasks</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
